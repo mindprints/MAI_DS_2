@@ -1,0 +1,101 @@
+{
+  "drafted": "2026-12-01",
+  "questions": [
+    {
+      "id": "mistral-large-4-weights",
+      "answer": 0,
+      "en": {
+        "q": "In late October 2026, Mistral AI released the downloadable weights of which model, nicknamed “Le Chonk”?",
+        "options": [
+          "Mistral Large 4",
+          "Mistral Medium 3",
+          "Mixtral 8x22B",
+          "Codestral 2"
+        ],
+        "why": "Mistral published the open weights of its roughly one-trillion-parameter multimodal model Mistral Large 4 so organisations can download and run it on their own infrastructure. Open weights give more control over sensitive workloads such as coding and defensive cybersecurity than a closed API alone."
+      },
+      "sv": {
+        "q": "I slutet av oktober 2026 släppte Mistral AI de nedladdningsbara vikterna för vilken modell, med smeknamnet ”Le Chonk”?",
+        "options": [
+          "Mistral Large 4",
+          "Mistral Medium 3",
+          "Mixtral 8x22B",
+          "Codestral 2"
+        ],
+        "why": "Mistral publicerade de öppna vikterna för sin multimodal modell Mistral Large 4 med ungefär en biljon parametrar, så att organisationer kan ladda ner och köra den på egen infrastruktur. Öppna vikter ger mer kontroll över känsliga arbetsflöden, till exempel kodning och defensiv cybersäkerhet, än en stängd API ensam."
+      }
+    },
+    {
+      "id": "anthropic-ipo-s1",
+      "answer": 0,
+      "en": {
+        "q": "In October 2026, which company filed an S-1 registration statement aiming to list its shares on the Nasdaq under the ticker “ANT”?",
+        "options": [
+          "Anthropic",
+          "OpenAI",
+          "xAI",
+          "Cohere"
+        ],
+        "why": "Anthropic, the company behind the Claude models, filed its Form S-1 with the US Securities and Exchange Commission for a proposed initial public offering on the Nasdaq. The filing made the company’s finances and risks public for the first time as it prepared to go public."
+      },
+      "sv": {
+        "q": "I oktober 2026 lämnade vilket bolag in en S-1-registrering med sikte på att notera sina aktier på Nasdaq under tickern ”ANT”?",
+        "options": [
+          "Anthropic",
+          "OpenAI",
+          "xAI",
+          "Cohere"
+        ],
+        "why": "Anthropic, bolaget bakom Claude-modellerna, lämnade in sin Form S-1 till den amerikanska finansinspektionen SEC för en planerad börsintroduktion på Nasdaq. Dokumentet gjorde bolagets ekonomi och risker offentliga för första gången när det förberedde sig för att bli börsnoterat."
+      }
+    },
+    {
+      "id": "genie-4-world-model",
+      "answer": 0,
+      "en": {
+        "q": "In October 2026, Google DeepMind announced Genie 4. What is it primarily?",
+        "options": [
+          "A real-time interactive world model that generates scenes together with native audio",
+          "A new text-only language model specialised for coding",
+          "An open-weight speech-to-text model for many languages",
+          "A chip designed for training large neural networks"
+        ],
+        "why": "Genie 4 is a world model that builds explorable simulated environments from prompts in real time. It generates matching audio natively—ambient sound, music and dialogue—and users can steer the scene with further text instructions while it runs."
+      },
+      "sv": {
+        "q": "I oktober 2026 presenterade Google DeepMind Genie 4. Vad är det i första hand?",
+        "options": [
+          "En interaktiv världsmodell i realtid som genererar scener tillsammans med inbyggt ljud",
+          "En ny text-only-språkmodell specialiserad på kodning",
+          "En öppenviktsmodell för tal-till-text på många språk",
+          "Ett chip avsett för att träna stora neurala nätverk"
+        ],
+        "why": "Genie 4 är en världsmodell som bygger utforskbara simulerade miljöer från promptar i realtid. Den genererar matchande ljud inbyggt—omgivningsljud, musik och dialog—och användare kan styra scenen med nya textinstruktioner medan den körs."
+      }
+    },
+    {
+      "id": "ai-training-opt-out-token",
+      "answer": 0,
+      "en": {
+        "q": "In late October 2026, OpenAI, Google, Microsoft and Anthropic said they would honour a shared robots.txt signal that lets website owners do which of the following?",
+        "options": [
+          "Express a preference that their content not be used to train generative AI models",
+          "Block their pages from ordinary search-engine indexing",
+          "Require every AI company to pay a fixed fee per crawl",
+          "Force chatbots to show the site’s own advertisements"
+        ],
+        "why": "The four companies backed one common policy token so a site can state, in a single robots.txt entry, that its content should not be used for generative AI training. That replaces the need to configure a separate rule for each company’s crawler, though it does not by itself stop crawling or remove data already used in past training."
+      },
+      "sv": {
+        "q": "I slutet av oktober 2026 sade OpenAI, Google, Microsoft och Anthropic att de skulle respektera en gemensam robots.txt-signal som låter webbplatsägare göra vilket av följande?",
+        "options": [
+          "Uttrycka en preferens att deras innehåll inte ska användas för att träna generativa AI-modeller",
+          "Blockera sina sidor från vanlig sökindexering",
+          "Kräva att varje AI-bolag betalar en fast avgift per crawlning",
+          "Tvinga chatbottar att visa webbplatsens egna annonser"
+        ],
+        "why": "De fyra bolagen ställde sig bakom en gemensam policy-token så att en webbplats med en enda robots.txt-rad kan ange att innehållet inte ska användas för generativ AI-träning. Det ersätter behovet av en separat regel för varje bolags crawler, men stoppar i sig varken crawlning eller tar bort data som redan använts i tidigare träning."
+      }
+    }
+  ]
+}
