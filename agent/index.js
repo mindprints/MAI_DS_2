@@ -291,6 +291,16 @@ async function main() {
   const s = await gitrepo.status();
   console.log(`Agent starting on branch ${s.branch} (${s.last}) in ${config.repoDir}`);
 
+  // Find out now, not at 06:00, if the git credential is broken (expired
+  // token, revoked deploy key). Every daily job ends in a push.
+  const pushError = await gitrepo.checkPushAccess();
+  if (pushError) {
+    console.error('Git push access check failed:', pushError);
+    await notify(
+      `⚠️ Agent started but cannot push to GitHub — tonight's daily jobs will fail.\n\n${pushError}\n\nFix the deploy key (GIT_SSH_KEY_B64) or GITHUB_TOKEN in Dokploy and restart.`,
+    );
+  }
+
   // Cosmetic, and Telegram is a third party that can be having a bad day —
   // never let this stop the bot from coming up.
   try {
