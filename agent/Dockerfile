@@ -3,7 +3,7 @@
 #   docker build -f agent/Dockerfile -t mai-agent .
 FROM node:20-alpine
 
-RUN apk add --no-cache git
+RUN apk add --no-cache git openssh-client
 
 WORKDIR /app
 COPY package*.json ./

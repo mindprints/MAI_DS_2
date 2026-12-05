@@ -92,7 +92,22 @@ Plain message → treated as an edit instruction ("Change the hero text…").
    a message to @userinfobot, or check `getUpdates`); group ids are negative
    numbers like `-1001234567890`.
 3. Get each editor's numeric Telegram user id (also via @userinfobot).
-4. Create a fine-grained GitHub token with Contents read/write on this repo.
+4. Give the agent write access to the repo with an SSH **deploy key** (does
+   not expire, unlike a personal access token):
+   ```
+   ssh-keygen -t ed25519 -N "" -C mai-agent -f mai-agent-key
+   ```
+   Add `mai-agent-key.pub` in GitHub → repo Settings → Deploy keys, with
+   **Allow write access** ticked. Then set `GIT_SSH_KEY_B64` in Dokploy to
+   the one-line base64 of the private key:
+   `base64 -w0 mai-agent-key` (Linux/Git Bash) or
+   `[Convert]::ToBase64String([IO.File]::ReadAllBytes("mai-agent-key"))`
+   (PowerShell). Delete the local key files afterwards.
+   If `main` has branch protection, deploy keys must be allowed to push.
+   (`GITHUB_TOKEN`, a fine-grained token with Contents read/write, still
+   works as a fallback but has to be rotated when it expires.)
+   At startup the agent does a dry-run push and posts a warning to Telegram
+   if it can't push.
 5. Deploy on Dokploy as a **second application** from this repo with
    Dockerfile path `agent/Dockerfile`, on `AGENT_BRANCH`, with the
    environment variables below. In production that is `main` and
@@ -107,7 +122,8 @@ TELEGRAM_BOT_TOKEN=123456:ABC...
 TELEGRAM_ALLOWED_USER_IDS=11111111,22222222
 ANTHROPIC_API_KEY=sk-ant-...
 GITHUB_REPO=mindprints/MAI_DS_2      # required in Docker (clone at boot)
-GITHUB_TOKEN=github_pat_...          # required in Docker
+GIT_SSH_KEY_B64=LS0tLS1C...          # deploy key, base64 (preferred)
+GITHUB_TOKEN=github_pat_...          # or a token instead (expires)
 
 # Strongly recommended
 TELEGRAM_CHAT_ID=-1001234567890      # lock the bot to one chat
