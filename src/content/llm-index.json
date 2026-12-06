@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-03",
+  "fetched_at": "2026-12-06",
   "source": "Artificial Analysis Intelligence Index",
   "source_url": "https://artificialanalysis.ai/",
   "closed": [
@@ -21,19 +21,19 @@
   ],
   "open": [
     {
+      "name": "MiniMax-M4",
+      "creator": "MiniMax",
+      "score": 47
+    },
+    {
       "name": "Kimi K3.1 Pro",
       "creator": "Kimi",
       "score": 47
     },
     {
-      "name": "DeepSeek V4.1 Flash 1017",
-      "creator": "DeepSeek",
-      "score": 32
-    },
-    {
-      "name": "GLM-5.3",
+      "name": "GLM-5.4",
       "creator": "Z AI",
-      "score": 32
+      "score": 42
     }
   ]
 }
