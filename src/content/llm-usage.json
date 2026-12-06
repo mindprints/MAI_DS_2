@@ -1,39 +1,39 @@
 {
-  "fetched_at": "2026-12-03",
-  "as_of": "2026-12-03T05:25:13.400Z",
-  "window_start": "2026-11-26",
-  "window_end": "2026-12-02",
+  "fetched_at": "2026-12-06",
+  "as_of": "2026-12-06T05:25:30.330Z",
+  "window_start": "2026-11-29",
+  "window_end": "2026-12-05",
   "source": "OpenRouter (openrouter.ai/rankings)",
   "source_url": "https://openrouter.ai/rankings",
   "models": [
     {
       "name": "DeepSeek V4.1 Flash",
       "lab": "DeepSeek",
-      "share": 46.7
+      "share": 44.3
     },
     {
       "name": "Hy4 flash",
       "lab": "Tencent",
-      "share": 8.9
+      "share": 5.6
     },
     {
       "name": "GLM 5.3 Flash",
       "lab": "Z.ai",
-      "share": 4.2
+      "share": 4.9
     }
   ],
   "labs": [
     {
       "name": "DeepSeek",
-      "share": 48.9
-    },
-    {
-      "name": "Tencent",
-      "share": 9.3
+      "share": 46.4
     },
     {
       "name": "Z.ai",
-      "share": 6.3
+      "share": 7.2
+    },
+    {
+      "name": "Anthropic",
+      "share": 6.7
     }
   ]
 }
