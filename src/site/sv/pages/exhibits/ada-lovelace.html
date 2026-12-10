@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ada Lovelace: Hur såg programmet ut? | Museum of Artificial Intelligence</title>
+  <meta name="description" content="Det ser mer ut som en bokföringstabell än som kod. I sin not G från 1843 visade Ada Lovelace, rad för rad, hur Charles Babbages ännu obyggda analytiska maskin skulle kunna beräkna Bernoullital.">
+  <link rel="alternate" hreflang="en" href="https://aimuseum.se/pages/exhibits/ada-lovelace.html">
+  <link rel="stylesheet" href="/assets/exhibits/ada-lovelace/exhibit.css">
+  <script defer src="/assets/exhibits/ada-lovelace/exhibit.js"></script>
+</head>
+<body>
+  <header class="frame masthead">
+    <a href="/sv/">← Till museet</a>
+    <a lang="en" href="/pages/exhibits/ada-lovelace.html">English</a>
+  </header>
+  <main class="frame">
+    <p class="kicker">Virtuella museet / Föremål 01</p>
+    <h1>Ada Lovelace: Hur såg programmet ut?</h1>
+    <p class="intro">Det ser mer ut som en bokföringstabell än som kod. I sin not G från 1843 visade Ada Lovelace, rad för rad, hur Charles Babbages ännu obyggda analytiska maskin skulle kunna beräkna Bernoullital.</p>
+    <section aria-labelledby="scan">
+      <h2 id="scan">Se originaltabellen</h2>
+      <figure>
+        <div class="toolbar">
+          <div class="zoom" hidden>
+            <label for="magnification">Zoom</label>
+            <select id="magnification"><option value="100">100%</option><option value="175">175%</option><option value="250">250%</option><option value="400">400%</option><option value="600">600%</option></select>
+          </div>
+          <a href="/assets/exhibits/ada-lovelace/note-g.webp">Öppna hela bilden ↗</a>
+        </div>
+        <p id="pan-help" class="hint" hidden>Rulla eller använd piltangenterna i bildytan för att se mer när du har zoomat in.</p>
+        <div class="scan-window" role="region" aria-label="Tabellen">
+          <img src="/assets/exhibits/ada-lovelace/note-g.webp" width="2000" height="1400" alt="Facsimil av Lovelaces tryckta tabell från 1843. Varje rad visar en räkneoperation och var resultatet ska sparas. De första tre raderna förklaras nedan.">
+        </div>
+        <figcaption id="scan-caption">Ada Lovelace, <cite>Note G</cite>, <cite>Scientific Memoirs</cite>, 1843. <a href="https://commons.wikimedia.org/wiki/File:Diagram_for_the_computation_of_Bernoulli_numbers.jpg">Källa till bilden</a>.</figcaption>
+      </figure>
+    </section>
+    <section class="lesson" aria-labelledby="lesson">
+      <h2 id="lesson">Prova de första tre raderna</h2>
+      <p>I Lovelaces exempel börjar maskinen med n = 4.</p>
+      <ol class="steps">
+        <li><div><h3>Fördubbla 4.</h3><p>Maskinen sparar kopior av 8 för senare steg.</p></div><p class="formula">2 × 4 = 8</p></li>
+        <li><div><h3>Dra 1 från en kopia av 8.</h3><p>Resultatet blir 7.</p></div><p class="formula">8 − 1 = 7</p></li>
+        <li><div><h3>Lägg 1 till en annan kopia av 8.</h3><p>Resultatet blir 9.</p></div><p class="formula">8 + 1 = 9</p></li>
+      </ol>
+      <p>Det här är förberedelser, inte det färdiga Bernoullitalet. Längre ned i tabellen upprepas en hel grupp operationer med nya värden. I dag skulle vi kalla det en loop.</p>
+    </section>
+    <footer>
+      <ul>
+        <li><a href="https://www.fourmilab.ch/babbage/sketch.html#NoteG">Not G i översättningen från 1843</a></li>
+        <li><a href="https://hsm.ox.ac.uk/node/2750441">Oxfords vetenskapshistoriska museum</a></li>
+        <li><a href="/sv/pages/daily/2026-12-10-onthisday.html">Läs museets essä om Ada Lovelace</a></li>
+      </ul>
+    </footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ada Lovelace: What did the program look like? | Museum of Artificial Intelligence</title>
+  <meta name="description" content="It looks more like a ledger than a program. In her 1843 Note G, Ada Lovelace showed, row by row, how Charles Babbage’s unbuilt Analytical Engine could calculate Bernoulli numbers.">
+  <link rel="alternate" hreflang="sv" href="https://aimuseum.se/sv/pages/exhibits/ada-lovelace.html">
+  <link rel="stylesheet" href="/assets/exhibits/ada-lovelace/exhibit.css">
+  <script defer src="/assets/exhibits/ada-lovelace/exhibit.js"></script>
+</head>
+<body>
+  <header class="frame masthead">
+    <a href="/">← Museum home</a>
+    <a lang="sv" href="/sv/pages/exhibits/ada-lovelace.html">Svenska</a>
+  </header>
+  <main class="frame">
+    <p class="kicker">Virtual museum / Exhibit 01</p>
+    <h1>Ada Lovelace: What did the program look like?</h1>
+    <p class="intro">It looks more like a ledger than a program. In her 1843 Note G, Ada Lovelace showed, row by row, how Charles Babbage’s unbuilt Analytical Engine could calculate Bernoulli numbers.</p>
+    <section aria-labelledby="scan">
+      <h2 id="scan">Look at the original table</h2>
+      <figure>
+        <div class="toolbar">
+          <div class="zoom" hidden>
+            <label for="magnification">Zoom</label>
+            <select id="magnification"><option value="100">100%</option><option value="175">175%</option><option value="250">250%</option><option value="400">400%</option><option value="600">600%</option></select>
+          </div>
+          <a href="/assets/exhibits/ada-lovelace/note-g.webp">Open the full-size image ↗</a>
+        </div>
+        <p id="pan-help" class="hint" hidden>Once zoomed in, scroll or use the arrow keys in the image area to see more.</p>
+        <div class="scan-window" role="region" aria-label="The table">
+          <img src="/assets/exhibits/ada-lovelace/note-g.webp" width="2000" height="1400" alt="Facsimile of Lovelace’s printed 1843 table. Each row shows an arithmetic operation and where its result goes. The first three rows are explained below.">
+        </div>
+        <figcaption id="scan-caption">Ada Lovelace, <cite>Note G</cite>, <cite>Scientific Memoirs</cite>, 1843. <a href="https://commons.wikimedia.org/wiki/File:Diagram_for_the_computation_of_Bernoulli_numbers.jpg">Image source</a>.</figcaption>
+      </figure>
+    </section>
+    <section class="lesson" aria-labelledby="lesson">
+      <h2 id="lesson">Try the first three rows</h2>
+      <p>In Lovelace’s example the machine starts with n = 4.</p>
+      <ol class="steps">
+        <li><div><h3>Double 4.</h3><p>The machine saves copies of 8 for later steps.</p></div><p class="formula">2 × 4 = 8</p></li>
+        <li><div><h3>Subtract 1 from one copy of 8.</h3><p>The result is 7.</p></div><p class="formula">8 − 1 = 7</p></li>
+        <li><div><h3>Add 1 to another copy of 8.</h3><p>The result is 9.</p></div><p class="formula">8 + 1 = 9</p></li>
+      </ol>
+      <p>This is setup, not the finished Bernoulli number. Farther down the table, a group of operations is repeated with new values. Today we’d call that a loop.</p>
+    </section>
+    <footer>
+      <ul>
+        <li><a href="https://www.fourmilab.ch/babbage/sketch.html#NoteG">Note G in the 1843 translation</a></li>
+        <li><a href="https://hsm.ox.ac.uk/node/2750441">Oxford’s History of Science Museum</a></li>
+        <li><a href="/pages/daily/2026-12-10-onthisday.html">Read the museum’s essay on Ada Lovelace</a></li>
+      </ul>
+    </footer>
+  </main>
+</body>
+</html>
