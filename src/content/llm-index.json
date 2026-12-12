@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11",
+  "fetched_at": "2026-12-12",
   "source": "Artificial Analysis Intelligence Index",
   "source_url": "https://artificialanalysis.ai/",
   "closed": [
@@ -9,13 +9,13 @@
       "score": 65
     },
     {
-      "name": "Gemini 4 Neon",
-      "creator": "Google",
-      "score": 62
+      "name": "GPT-6.3 Astra",
+      "creator": "OpenAI",
+      "score": 64
     },
     {
-      "name": "GPT-6.2 Astra",
-      "creator": "OpenAI",
+      "name": "Gemini 4 Neon",
+      "creator": "Google",
       "score": 62
     }
   ],
