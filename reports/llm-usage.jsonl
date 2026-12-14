@@ -289,3 +289,4 @@
 {"ts":"2026-12-12T05:10:48.632Z","job":"onthisday","provider":"openrouter","model":"x-ai/grok-4.5","inputTokens":1721,"outputTokens":2582,"costUsd":0.016805844}
 {"ts":"2026-12-13T05:01:00.066Z","job":"ainews","provider":"openrouter","model":"x-ai/grok-4.5","inputTokens":98152,"outputTokens":2959,"costUsd":0.177828156}
 {"ts":"2026-12-13T05:12:13.709Z","job":"onthisday","provider":"openrouter","model":"x-ai/grok-4.5","inputTokens":1721,"outputTokens":7284,"costUsd":0.044735724}
+{"ts":"2026-12-14T05:01:05.555Z","job":"ainews","provider":"openrouter","model":"x-ai/grok-4.5","inputTokens":114199,"outputTokens":2981,"costUsd":0.182593224}
