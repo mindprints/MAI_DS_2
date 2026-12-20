@@ -1,35 +1,35 @@
 {
-  "fetched_at": "2026-12-19",
-  "as_of": "2026-12-19T05:25:19.248Z",
-  "window_start": "2026-12-12",
-  "window_end": "2026-12-18",
+  "fetched_at": "2026-12-20",
+  "as_of": "2026-12-20T05:25:20.623Z",
+  "window_start": "2026-12-13",
+  "window_end": "2026-12-19",
   "source": "OpenRouter (openrouter.ai/rankings)",
   "source_url": "https://openrouter.ai/rankings",
   "models": [
     {
       "name": "DeepSeek V4.1 Flash",
       "lab": "DeepSeek",
-      "share": 52.5
+      "share": 53.9
     },
     {
       "name": "Muse Ember 1.1",
       "lab": "Meta",
-      "share": 6
+      "share": 5.1
     },
     {
       "name": "GLM 5.3 Flash",
       "lab": "Z.ai",
-      "share": 3.4
+      "share": 3.2
     }
   ],
   "labs": [
     {
       "name": "DeepSeek",
-      "share": 53.9
+      "share": 55.3
     },
     {
       "name": "Meta",
-      "share": 7
+      "share": 5.9
     },
     {
       "name": "OpenAI",
