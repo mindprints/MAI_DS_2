@@ -1,8 +1,13 @@
 {
-  "fetched_at": "2026-12-21",
+  "fetched_at": "2026-12-22",
   "source": "Artificial Analysis Intelligence Index",
   "source_url": "https://artificialanalysis.ai/",
   "closed": [
+    {
+      "name": "Claude Opus 5.6",
+      "creator": "Anthropic",
+      "score": 65
+    },
     {
       "name": "Claude Fable 5.2",
       "creator": "Anthropic",
@@ -12,11 +17,6 @@
       "name": "GPT-6.3 Astra",
       "creator": "OpenAI",
       "score": 61
-    },
-    {
-      "name": "Gemini 4 Neon",
-      "creator": "Google",
-      "score": 59
     }
   ],
   "open": [
@@ -31,9 +31,9 @@
       "score": 43
     },
     {
-      "name": "DeepSeek V4.1 Flash 1214",
-      "creator": "DeepSeek",
-      "score": 38
+      "name": "Kimi K3.2 Flash",
+      "creator": "Kimi",
+      "score": 43
     }
   ]
 }
