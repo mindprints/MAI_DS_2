@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23",
+  "fetched_at": "2026-12-24",
   "source": "Artificial Analysis Intelligence Index",
   "source_url": "https://artificialanalysis.ai/",
   "closed": [
@@ -21,17 +21,17 @@
   ],
   "open": [
     {
+      "name": "Kimi K3.2 Flash",
+      "creator": "Kimi",
+      "score": 44
+    },
+    {
       "name": "MiniMax-M4",
       "creator": "MiniMax",
       "score": 43
     },
     {
       "name": "Kimi K3.1 Pro",
-      "creator": "Kimi",
-      "score": 43
-    },
-    {
-      "name": "Kimi K3.2 Flash",
       "creator": "Kimi",
       "score": 43
     }
