@@ -1,15 +1,15 @@
 {
-  "fetched_at": "2026-12-25",
-  "as_of": "2026-12-25T05:25:26.925Z",
-  "window_start": "2026-12-18",
-  "window_end": "2026-12-24",
+  "fetched_at": "2026-12-26",
+  "as_of": "2026-12-26T05:25:28.151Z",
+  "window_start": "2026-12-19",
+  "window_end": "2026-12-25",
   "source": "OpenRouter (openrouter.ai/rankings)",
   "source_url": "https://openrouter.ai/rankings",
   "models": [
     {
       "name": "DeepSeek V4.1 Flash",
       "lab": "DeepSeek",
-      "share": 55.4
+      "share": 54.7
     },
     {
       "name": "GPT-6 Luna",
@@ -25,15 +25,15 @@
   "labs": [
     {
       "name": "DeepSeek",
-      "share": 56.9
+      "share": 56.2
     },
     {
       "name": "OpenAI",
-      "share": 5.3
+      "share": 5.1
     },
     {
       "name": "Anthropic",
-      "share": 5.3
+      "share": 5
     }
   ]
 }
