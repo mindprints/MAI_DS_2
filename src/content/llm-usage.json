@@ -1,39 +1,39 @@
 {
-  "fetched_at": "2026-12-29",
-  "as_of": "2026-12-29T05:25:32.590Z",
-  "window_start": "2026-12-22",
-  "window_end": "2026-12-28",
+  "fetched_at": "2026-12-30",
+  "as_of": "2026-12-30T05:25:11.881Z",
+  "window_start": "2026-12-23",
+  "window_end": "2026-12-29",
   "source": "OpenRouter (openrouter.ai/rankings)",
   "source_url": "https://openrouter.ai/rankings",
   "models": [
     {
       "name": "DeepSeek V4.1 Flash",
       "lab": "DeepSeek",
-      "share": 55.1
+      "share": 53.9
     },
     {
       "name": "Hy4.1 flash",
       "lab": "Tencent",
-      "share": 6.3
+      "share": 7.6
     },
     {
       "name": "GPT-6 Luna",
       "lab": "OpenAI",
-      "share": 2.6
+      "share": 2.5
     }
   ],
   "labs": [
     {
       "name": "DeepSeek",
-      "share": 56.4
+      "share": 55.2
     },
     {
       "name": "Tencent",
-      "share": 7.2
+      "share": 8.1
     },
     {
       "name": "OpenAI",
-      "share": 4.4
+      "share": 4.2
     }
   ]
 }
